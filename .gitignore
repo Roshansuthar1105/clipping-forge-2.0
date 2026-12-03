@@ -1,0 +1,16 @@
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+cookies.txt
+data/
+sources/
+outputs/
+*.db
+*.db-wal
+*.db-shm
+*.log
